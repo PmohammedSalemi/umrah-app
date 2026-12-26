@@ -1,0 +1,44 @@
+Apa yang ingin Anda lakukan?
+Pilih layanan untuk melanjutkan
+Manasik Umrah
+Ihram, tawaf, sa'i, dan doa
+Kompas Kiblat
+Temukan arah Ka'bah
+Waktu Shalat
+Waktu akurat dan adzan sesuai lokasi Anda
+Perbarui lokasi
+Lokasi diperlukan. Ketuk tombol untuk menemukan lokasi Anda.
+Lokasi ditemukan
+Kompas Kiblat
+Arah kiblat: {d}° dari Utara
+Jarak ke Ka'bah: {d} km
+Arah Anda: {d}°
+Anda menghadap kiblat
+Putar hingga ikon Ka'bah berada di atas
+Untuk akurasi terbaik, pegang ponsel mendatar, gerakkan membentuk angka 8, dan jauhi logam serta magnet.
+Sensor kompas tidak ditemukan di perangkat ini. Gunakan ponsel atau coba penggeser uji.
+Mode uji (tanpa sensor)
+Arah kiblat dihitung secara tepat dari lokasi Anda. Kompas bergantung pada sensor perangkat, jadi pastikan dengan sumber lain bila memungkinkan.
+Waktu Shalat
+Shalat berikutnya
+dalam {t}
+Subuh
+Terbit
+Zuhur
+Asar
+Magrib
+Isya
+Metode perhitungan
+Umm al-Qura (Makkah)
+Liga Muslim Dunia
+Otoritas Umum Mesir
+Karachi (Ilmu Islam)
+ISNA (Amerika Utara)
+Perhitungan Asar
+Standar
+Hanafi
+Putar adzan saat waktu shalat (selama aplikasi terbuka)
+Putar adzan
+Berhenti
+File audio adzan tidak ditemukan. Tambahkan ke assets/audio (lihat README).
+Waktu dihitung di perangkat Anda dari lokasi dan zona waktu, dan bisa berbeda satu atau dua menit dari masjid setempat.

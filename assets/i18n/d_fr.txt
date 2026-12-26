@@ -1,0 +1,33 @@
+Invocations et guide
+Des invocations authentiques pour votre Oumra, disponibles hors ligne
+Tout
+Enregistrées
+Aucune invocation enregistrée. Touchez le marque-page d'une invocation pour l'ajouter ici.
+Copier
+Ajoutée à votre liste
+Retirée de votre liste
+Invocations authentiques
+Fonctionne hors ligne
+Votre nom
+Modifier le nom
+Saisissez votre nom
+Enregistrer
+Votre progression
+Tawaf : {n} tours sur {m}
+Sa'i : {n} trajets sur {m}
+Paramètres
+Langue
+Taille du texte
+Réinitialiser toute la progression
+Cela réinitialisera votre progression du Tawaf et du Sa'i. Continuer ?
+Progression réinitialisée
+À propos
+Umrah Companion vous accompagne pendant la Oumra avec des rites pas à pas, des compteurs et des invocations authentiques, même sans internet.
+Version {v}
+Votre position n'est utilisée que sur votre appareil et n'est jamais envoyée.
+Cette application n'est qu'une aide. Suivez toujours les conseils de savants qualifiés.
+Au nom d'Allah, et Allah est le plus grand.
+Notre Seigneur, accepte ceci de notre part. Tu es l'Audient, l'Omniscient.
+Gloire à Allah, louange à Allah, il n'y a de divinité qu'Allah, et Allah est le plus grand.
+Notre Seigneur, nous nous sommes fait du tort. Si Tu ne nous pardonnes pas et ne nous fais pas miséricorde, nous serons certes parmi les perdants.
+Notre Seigneur, ne laisse pas dévier nos cœurs après que Tu nous as guidés, et accorde-nous une miséricorde de Ta part. Tu es le Grand Donateur.

@@ -1,0 +1,44 @@
+Nima qilmoqchisiz?
+Davom etish uchun xizmatni tanlang
+Umra amallari
+Ehrom, tavof, sa'y va duolar
+Qibla kompasi
+Ka'ba yo'nalishini toping
+Namoz vaqtlari
+Joylashuvingizga mos aniq vaqtlar va azon
+Joylashuvni yangilash
+Joylashuv kerak. Uni aniqlash uchun tugmani bosing.
+Joylashuv topildi
+Qibla kompasi
+Qibla yo'nalishi: shimoldan {d}°
+Ka'bagacha masofa: {d} km
+Sizning yo'nalishingiz: {d}°
+Siz qibla tomonga qaragansiz
+Ka'ba belgisi tepaga chiqquncha buriling
+Eng yaxshi aniqlik uchun telefonni tekis ushlang, 8 raqami shaklida harakatlantiring va metall hamda magnitdan uzoq turing.
+Bu qurilmada kompas datchigi topilmadi. Telefondan foydalaning yoki sinov surgichini sinab ko'ring.
+Sinov rejimi (datchiksiz)
+Qibla yo'nalishi joylashuvingizdan aniq hisoblanadi. Kompas qurilma datchigiga bog'liq, shuning uchun imkon bo'lsa boshqa manba bilan tekshiring.
+Namoz vaqtlari
+Keyingi namoz
+{t} dan keyin
+Bomdod
+Quyosh chiqishi
+Peshin
+Asr
+Shom
+Xufton
+Hisoblash usuli
+Ummul Qura (Makka)
+Butunjahon Musulmonlar Ligasi
+Misr Bosh Boshqarmasi
+Karachi (Islom ilmlari)
+ISNA (Shimoliy Amerika)
+Asr hisobi
+Standart
+Hanafiy
+Namoz vaqtida azonni ijro etish (ilova ochiq bo'lsa)
+Azonni ijro etish
+To'xtatish
+Azon audio fayli topilmadi. Uni assets/audio ga qo'shing (README ga qarang).
+Vaqtlar qurilmangizda joylashuv va vaqt mintaqasidan hisoblanadi va mahalliy masjiddan bir-ikki daqiqa farq qilishi mumkin.

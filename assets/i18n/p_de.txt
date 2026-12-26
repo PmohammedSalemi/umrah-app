@@ -1,0 +1,44 @@
+Was möchtest du tun?
+Wähle einen Dienst, um fortzufahren
+Umra-Riten
+Ihram, Tawaf, Sa'i und Bittgebete
+Qibla-Kompass
+Finde die Richtung der Kaaba
+Gebetszeiten
+Genaue Zeiten und Adhan für deinen Standort
+Standort aktualisieren
+Standort erforderlich. Tippe auf die Taste, um ihn zu ermitteln.
+Standort gefunden
+Qibla-Kompass
+Qibla-Richtung: {d}° von Norden
+Entfernung zur Kaaba: {d} km
+Deine Richtung: {d}°
+Du schaust in Richtung Qibla
+Drehe dich, bis das Kaaba-Symbol oben ist
+Halte das Telefon für beste Genauigkeit flach, bewege es in einer Acht und halte Abstand zu Metall und Magneten.
+Auf diesem Gerät wurde kein Kompasssensor gefunden. Nutze ein Telefon oder probiere den Testregler.
+Testmodus (ohne Sensor)
+Die Qibla-Richtung wird exakt aus deinem Standort berechnet. Der Kompass hängt vom Sensor deines Geräts ab, bestätige ihn daher wenn möglich mit einer zweiten Quelle.
+Gebetszeiten
+Nächstes Gebet
+in {t}
+Fadschr
+Sonnenaufgang
+Dhuhr
+Asr
+Maghrib
+Ischa
+Berechnungsmethode
+Umm al-Qura (Mekka)
+Islamische Weltliga
+Ägyptische Behörde
+Karatschi (Islamische Wissenschaften)
+ISNA (Nordamerika)
+Asr-Berechnung
+Standard
+Hanafitisch
+Adhan zur Gebetszeit abspielen (bei geöffneter App)
+Adhan abspielen
+Stopp
+Adhan-Audiodatei nicht gefunden. Füge sie zu assets/audio hinzu (siehe README).
+Die Zeiten werden auf deinem Gerät aus Standort und Zeitzone berechnet und können um ein bis zwei Minuten von deiner Moschee abweichen.

@@ -1,0 +1,90 @@
+Assalamu alaikum
+Gast Allahs
+Mekka, Saudi-Arabien
+UMRA-REISE
+Deine heilige Reise
+Vollziehe deine Riten mit Ruhe, Konzentration und Hingabe.
+Umra fortsetzen
+Tag {n} von {m}
+Umra-Fortschritt
+{n} von {m} Riten abgeschlossen
+{p} % abgeschlossen
+Abgeschlossen
+Nächster Ritus
+{n} Runden
+{n} Läufe
+Mekka
+Riten & Anleitung
+Alle anzeigen
+Tawaf starten
+Umkreisung der Kaaba
+Sa'i starten
+Zwischen Safa und Marwa
+Beginnen
+Bittgebet
+Bittgebete & Dhikr
+Anleitung
+Schritt für Schritt
+Bittgebet des Tages
+Unser Herr, gib uns Gutes im Diesseits und Gutes im Jenseits und bewahre uns vor der Strafe des Feuers.
+Verfolge deine Runden um die Kaaba
+Mekka • Masdschid al-Haram
+Runde {n} von {m}
+von {m}
+RUNDEN ABGESCHLOSSEN
+Insgesamt {n} Runden
+Runde abschließen
+Nach jeder Runde antippen
+BITTGEBET FÜR DIESE RUNDE
+Rückgängig
+Zurücksetzen
+Zähler zurücksetzen und neu beginnen?
+Abbrechen
+Ja, zurücksetzen
+Möge Allah deinen Tawaf annehmen
+Du hast alle sieben Runden abgeschlossen. Jetzt kannst du mit dem Sa'i fortfahren.
+Weiter zum Sa'i
+Vorgeschlagene Bittgebete. Du kannst auch mit eigenen Worten beten.
+Ihram
+Miqat, Sunna & Bittgebete
+Dein Standort & Miqat
+Ermittle deinen Standort, um den nächsten Miqat zu sehen und vor dem Überschreiten erinnert zu werden.
+Standort ermitteln
+Standort wird ermittelt...
+Genauigkeit: ± {m} m
+Entfernung zur Kaaba: {d} km
+Nächster Miqat: {n}
+Wähle den Miqat deiner Route
+{d} km vom Miqat entfernt
+Du bist am Miqat. Tritt jetzt in den Ihram für die Umra ein; überschreite ihn nicht ohne Ihram.
+Der Miqat ist nah. Mach dich bereit: Ghusl und Ihram-Kleidung anlegen.
+Du bist noch weit vom Miqat entfernt.
+Du bist nahe Mekka. Innerhalb der Haram-Grenze tritt man für die Umra von außerhalb ein, z. B. von Tan'im.
+Standortdienste sind aus. Schalte sie ein und versuche es erneut.
+Standortberechtigung wurde nicht erteilt.
+Standortberechtigung dauerhaft abgelehnt. Aktiviere sie in den Geräteeinstellungen.
+Standort konnte nicht ermittelt werden. Bitte erneut versuchen.
+Beim Flug achte auf die Ansage des Piloten zum Miqat und tritt vorher in den Ihram ein.
+Sunna vor dem Ihram
+Verbote im Ihram
+Talbiya & Bittgebete
+Nur zur Orientierung; bestätige es bei einem Gelehrten oder deiner Gruppe. Miqat-Koordinaten sind ungefähr.
+Automatisches Zählen per Standort
+Die App verfolgt deine Bewegung um die Kaaba und zählt die Runden automatisch. Die Taste „Runde abschließen" bleibt immer verfügbar.
+Automatisches Zählen aktivieren
+Simulationsmodus (zum Testen)
+Stopp
+Am Schwarzen Stein beginnen
+Stelle dich im Mataf auf Höhe des Schwarzen Steins (grünes Licht) und tippe auf die Taste.
+Startpunkt neu setzen
+Rundenfortschritt: {p} %
+Verbleibend: etwa {m} m ({d}°)
+Entfernung zum Kaaba-Zentrum: {m} m
+Richtung: gegen den Uhrzeigersinn (Kaaba links von dir).
+Schwaches Standortsignal. Zählen pausiert.
+Du bist außerhalb des Mataf-Bereichs. Gehe näher an die Kaaba, um zu zählen.
+Simulationsmodus: Testbewegung um die Kaaba.
+Die GPS-Genauigkeit im Haram ist begrenzt und die Zählung kann ungenau sein. Prüfe den Zähler und korrigiere ihn bei Bedarf manuell.
+Warte auf das erste Standortsignal...
+Standort & Miqat
+Optional: Finde vor dem Start den nächsten Miqat.

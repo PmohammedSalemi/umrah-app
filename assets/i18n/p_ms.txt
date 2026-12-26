@@ -1,0 +1,44 @@
+Apa yang anda ingin lakukan?
+Pilih perkhidmatan untuk meneruskan
+Ibadah Umrah
+Ihram, tawaf, sa'i dan doa
+Kompas Kiblat
+Cari arah Kaabah
+Waktu Solat
+Waktu tepat dan azan mengikut lokasi anda
+Kemas kini lokasi
+Lokasi diperlukan. Ketik butang untuk mencari lokasi anda.
+Lokasi dijumpai
+Kompas Kiblat
+Arah kiblat: {d}° dari Utara
+Jarak ke Kaabah: {d} km
+Arah anda: {d}°
+Anda menghadap kiblat
+Pusing sehingga ikon Kaabah berada di atas
+Untuk ketepatan terbaik, pegang telefon mendatar, gerakkan seperti angka 8 dan jauhi logam serta magnet.
+Penderia kompas tidak dijumpai pada peranti ini. Guna telefon atau cuba peluncur ujian.
+Mod ujian (tanpa penderia)
+Arah kiblat dikira dengan tepat dari lokasi anda. Kompas bergantung pada penderia peranti, jadi sahkan dengan sumber lain jika boleh.
+Waktu Solat
+Solat seterusnya
+dalam {t}
+Subuh
+Syuruk
+Zohor
+Asar
+Maghrib
+Isyak
+Kaedah pengiraan
+Umm al-Qura (Makkah)
+Liga Dunia Islam
+Pihak Berkuasa Am Mesir
+Karachi (Sains Islam)
+ISNA (Amerika Utara)
+Pengiraan Asar
+Standard
+Hanafi
+Mainkan azan pada waktu solat (semasa aplikasi dibuka)
+Mainkan azan
+Henti
+Fail audio azan tidak dijumpai. Tambah ke assets/audio (lihat README).
+Waktu dikira pada peranti anda berdasarkan lokasi dan zon waktu, dan mungkin berbeza seminit dua dengan masjid tempatan.

@@ -1,0 +1,90 @@
+Assalamu Alaikum
+Guest of Allah
+Makkah, Saudi Arabia
+UMRAH JOURNEY
+Your Sacred Journey
+Perform your rituals with ease, focus and devotion.
+Continue Umrah
+Day {n} of {m}
+Umrah Progress
+{n} of {m} rituals completed
+{p}% Complete
+Completed
+Next Ritual
+{n} Rounds
+{n} Laps
+Makkah
+Rituals & Guidance
+View All
+Start Tawaf
+Circumambulation
+Start Sa'i
+Between Safa & Marwah
+Begin
+Dua
+Supplications
+Guide
+Step-by-Step
+Daily Dua
+Our Lord, give us good in this world and good in the Hereafter, and protect us from the punishment of the Fire.
+Track your rounds around the Kaaba
+Makkah • Masjid al-Haram
+Round {n} of {m}
+of {m}
+ROUNDS COMPLETED
+{n} rounds total
+Complete Lap
+Tap after completing each round
+DUA FOR THIS LAP
+Undo
+Reset
+Reset the counter and start over?
+Cancel
+Yes, reset
+May Allah accept your Tawaf
+You completed all seven rounds. You can now continue to Sa'i.
+Continue to Sa'i
+Suggested supplications. You may also pray in your own words.
+Ihram
+Miqat, sunnahs & duas
+Your location & Miqat
+Find your location to see the nearest Miqat and be reminded before you pass it.
+Locate me
+Locating...
+Accuracy: ± {m} m
+Distance to the Kaaba: {d} km
+Nearest Miqat: {n}
+Choose the Miqat on your route
+{d} km from the Miqat
+You are at the Miqat. Enter Ihram for Umrah now; do not pass it without Ihram.
+The Miqat is close. Get ready: ghusl and put on your Ihram garments.
+You are still far from the Miqat.
+You are near Makkah. If you are inside the Haram boundary, enter Ihram for Umrah from the Hill (e.g. Tan'im).
+Location services are off. Turn them on and try again.
+Location permission was not granted.
+Location permission is permanently denied. Enable it in device settings.
+Could not get your location. Please try again.
+If you are flying, listen for the pilot's announcement of the Miqat and enter Ihram before it.
+Sunnahs before Ihram
+Prohibitions of Ihram
+Talbiyah & Duas
+For guidance only; confirm with a scholar or your group. Miqat coordinates are approximate.
+Automatic counting by location
+The app tracks your movement around the Kaaba and counts rounds automatically. The "Complete Lap" button is always available.
+Enable auto counting
+Simulation mode (for testing)
+Stop
+Start at the Black Stone
+Stand in line with the Black Stone (green light) at the Mataf, then tap the button.
+Reset start point
+Lap progress: {p}%
+Remaining: about {m} m ({d}°)
+Distance from Kaaba center: {m} m
+Direction: counter-clockwise (Kaaba on your left).
+Weak location signal. Counting is paused.
+You are outside the Mataf area. Move closer to the Kaaba to start counting.
+Simulation mode: test movement around the Kaaba.
+GPS accuracy inside the Haram is limited and the count may be off at times. Check the counter and correct it manually when needed.
+Waiting for the first location signal...
+Location & Miqat
+Optional: find your nearest Miqat before you start.

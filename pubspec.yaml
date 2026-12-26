@@ -1,0 +1,40 @@
+name: umrah_smart_guide
+description: "Umrah smart guide: rituals, Qibla compass and prayer times."
+publish_to: 'none'
+version: 1.1.0+2
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: any
+  provider: any
+  shared_preferences: any
+  flutter_animate: any
+  geolocator: any
+  flutter_compass: any
+  audioplayers: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: any
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/i18n/
+    - assets/audio/
+
+  # خط Cairo اختياري: ضع الملفين في assets/fonts ثم أزل علامة # من الأسطر التالية
+  # fonts:
+  #   - family: Cairo
+  #     fonts:
+  #       - asset: assets/fonts/Cairo-Regular.ttf
+  #       - asset: assets/fonts/Cairo-Bold.ttf
+  #         weight: 700

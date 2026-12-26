@@ -1,0 +1,44 @@
+Que souhaitez-vous faire ?
+Choisissez un service pour continuer
+Rites de la Oumra
+Ihram, Tawaf, Sa'i et invocations
+Boussole de la Qibla
+Trouvez la direction de la Kaaba
+Horaires de prière
+Horaires précis et adhan selon votre position
+Actualiser la position
+La position est nécessaire. Touchez le bouton pour vous localiser.
+Position trouvée
+Boussole de la Qibla
+Direction de la Qibla : {d}° depuis le Nord
+Distance jusqu'à la Kaaba : {d} km
+Votre cap : {d}°
+Vous faites face à la Qibla
+Tournez jusqu'à ce que l'icône de la Kaaba soit en haut
+Pour plus de précision, tenez le téléphone à plat, faites un mouvement en 8 et éloignez-vous des métaux et aimants.
+Aucun capteur de boussole sur cet appareil. Utilisez un téléphone ou essayez le curseur de test.
+Mode test (sans capteur)
+La direction de la Qibla est calculée exactement à partir de votre position. La boussole dépend du capteur de l'appareil ; confirmez avec une autre source si possible.
+Horaires de prière
+Prochaine prière
+dans {t}
+Fajr
+Lever du soleil
+Dhuhr
+Asr
+Maghrib
+Isha
+Méthode de calcul
+Umm al-Qura (La Mecque)
+Ligue islamique mondiale
+Autorité générale égyptienne
+Karachi (Sciences islamiques)
+ISNA (Amérique du Nord)
+Calcul de l'Asr
+Standard
+Hanafite
+Jouer l'adhan à l'heure de la prière (application ouverte)
+Jouer l'adhan
+Arrêter
+Fichier audio de l'adhan introuvable. Ajoutez-le dans assets/audio (voir README).
+Les horaires sont calculés sur votre appareil d'après votre position et votre fuseau horaire ; ils peuvent différer d'une ou deux minutes de votre mosquée.

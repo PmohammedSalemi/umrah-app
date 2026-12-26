@@ -1,0 +1,34 @@
+Track your trips between Safa and Marwa
+TRIP PROGRESS
+{n} of {m} trips
+Current Trip
+Towards Marwa
+Towards Safa
+From {a} to {b}
+Safa
+Marwa
+Destination
+Distance this trip
+Time elapsed
+Total overall
+Next: walk from {a} to {b}. Keep a steady pace and tap the button when you reach {b}.
+Start Sa'i
+Begin at Safa
+Complete Trip
+Tap when you reach {b}
+Finish Sa'i
+Pause
+Resume
+Share
+May Allah accept your Sa'i
+You completed all seven trips in {t}. Complete your Umrah by shaving or shortening your hair.
+Men: walk briskly between the two green lights.
+DUA AT THE START
+DHIKR ON SAFA & MARWA
+WHILE WALKING
+Indeed, Safa and Marwa are among the symbols of Allah. I begin with what Allah began with.
+Allah is the Greatest (x3). There is no god but Allah alone, without partner. His is the dominion and His is the praise, and He is capable of all things. There is no god but Allah alone; He fulfilled His promise, aided His servant, and defeated the confederates alone. Repeat three times, making a dua in between.
+My Lord, forgive and have mercy, for You are the best of those who show mercy.
+My Sa'i: {n} of {m} trips, time {t}.
+Copied to clipboard
+Distances are approximate (about 450 m per trip).

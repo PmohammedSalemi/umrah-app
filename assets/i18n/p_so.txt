@@ -1,0 +1,44 @@
+Maxaad rabtaa inaad sameyso?
+Dooro adeeg si aad u sii wadato
+Cibaadooyinka Cumrada
+Ixraam, Dawaaf, Sacy iyo ducooyin
+Boosaska Qiblada
+Hel jihada Kacbada
+Waqtiyada Salaadda
+Waqtiyo sax ah iyo aadaan goobtaada ku saleysan
+Cusboonaysii goobta
+Goobta ayaa loo baahan yahay. Taabo badhanka si aad u hesho goobtaada.
+Goobta waa la helay
+Boosaska Qiblada
+Jihada Qiblada: {d}° ka bilaabma Waqooyiga
+Masaafada Kacbada: {d} km
+Jihadaada: {d}°
+Waxaad wajahsan tahay Qiblada
+Wareeji ilaa astaanta Kacbada ay gaarto kor
+Si aad u hesho saxnaan fiican, telefoonka siman u qabo, u dhaqaaji sida tirada 8, oo ka fogow bir iyo magnet.
+Aaladdan kuma jirto dareemaha boosaska. Isticmaal telefoon ama tijaabi barta tijaabada.
+Habka tijaabada (dareeme la'aan)
+Jihada Qiblada si sax ah ayaa looga xisaabiyaa goobtaada. Boosaska waxay ku xiran tahay dareemaha aaladdaada, markaa ku hubi il kale haddii suurtagal tahay.
+Waqtiyada Salaadda
+Salaadda xigta
+{t} kadib
+Subax
+Qorrax soo bax
+Duhur
+Casar
+Maqrib
+Cisha
+Habka xisaabinta
+Umm al-Qura (Makka)
+Rabidada Muslimiinta Adduunka
+Hay'adda Guud ee Masar
+Karachi (Cilmiga Islaamka)
+ISNA (Waqooyiga Ameerika)
+Xisaabinta Casarka
+Caadi
+Xanafi
+Ku daar aadaanka waqtiga salaadda (marka barnaamijku furan yahay)
+Daar aadaanka
+Jooji
+Faylka codka aadaanka lama helin. Ku dar assets/audio (eeg README).
+Waqtiyada waxaa lagu xisaabiyaa aaladdaada goobtaada iyo aagga waqtiga, wuxuuna ka duwanaan karaa daqiiqad ama laba masjidkaaga.

@@ -1,0 +1,44 @@
+¿Qué quieres hacer?
+Elige un servicio para continuar
+Ritos de la Umra
+Ihram, Tawaf, Sa'i y súplicas
+Brújula de la Qibla
+Encuentra la dirección de la Kaaba
+Horarios de oración
+Horarios precisos y adhan según tu ubicación
+Actualizar ubicación
+Se necesita la ubicación. Toca el botón para encontrarla.
+Ubicación encontrada
+Brújula de la Qibla
+Dirección de la Qibla: {d}° desde el Norte
+Distancia a la Kaaba: {d} km
+Tu rumbo: {d}°
+Estás mirando hacia la Qibla
+Gira hasta que el icono de la Kaaba llegue arriba
+Para mayor precisión, sostén el teléfono plano, muévelo en forma de 8 y aléjate de metales e imanes.
+No se encontró sensor de brújula en este dispositivo. Usa un teléfono o prueba el control deslizante.
+Modo de prueba (sin sensor)
+La dirección de la Qibla se calcula con exactitud desde tu ubicación. La brújula depende del sensor del dispositivo, así que confírmala con otra fuente si es posible.
+Horarios de oración
+Próxima oración
+en {t}
+Fajr
+Amanecer
+Dhuhr
+Asr
+Maghrib
+Isha
+Método de cálculo
+Umm al-Qura (La Meca)
+Liga Mundial Musulmana
+Autoridad General Egipcia
+Karachi (Ciencias Islámicas)
+ISNA (Norteamérica)
+Cálculo del Asr
+Estándar
+Hanafí
+Reproducir el adhan a la hora de la oración (con la app abierta)
+Reproducir adhan
+Detener
+No se encontró el audio del adhan. Añade el archivo a assets/audio (ver README).
+Los horarios se calculan en tu dispositivo según tu ubicación y zona horaria, y pueden diferir uno o dos minutos de tu mezquita local.

@@ -1,0 +1,90 @@
+As-salamu alaykum
+Huésped de Allah
+La Meca, Arabia Saudita
+VIAJE DE LA UMRA
+Tu viaje sagrado
+Realiza tus ritos con calma, concentración y devoción.
+Continuar la Umra
+Día {n} de {m}
+Progreso de la Umra
+{n} de {m} ritos completados
+{p}% completado
+Completado
+Siguiente rito
+{n} vueltas
+{n} recorridos
+La Meca
+Ritos y guía
+Ver todo
+Iniciar el Tawaf
+Circunvalación
+Iniciar el Sa'i
+Entre Safa y Marwa
+Comenzar
+Dua
+Súplicas
+Guía
+Paso a paso
+Dua del día
+Señor nuestro, danos lo bueno en este mundo y lo bueno en la otra vida, y protégenos del castigo del Fuego.
+Sigue tus vueltas alrededor de la Kaaba
+La Meca • Masjid al-Haram
+Vuelta {n} de {m}
+de {m}
+VUELTAS COMPLETADAS
+{n} vueltas en total
+Completar vuelta
+Toca al terminar cada vuelta
+DUA DE ESTA VUELTA
+Deshacer
+Reiniciar
+¿Reiniciar el contador y empezar de nuevo?
+Cancelar
+Sí, reiniciar
+Que Allah acepte tu Tawaf
+Completaste las siete vueltas. Ahora puedes continuar con el Sa'i.
+Continuar al Sa'i
+Súplicas sugeridas. También puedes orar con tus propias palabras.
+Ihram
+Miqat, sunnas y duas
+Tu ubicación y el Miqat
+Localízate para ver el Miqat más cercano y recibir un aviso antes de cruzarlo.
+Localizarme
+Localizando...
+Precisión: ± {m} m
+Distancia a la Kaaba: {d} km
+Miqat más cercano: {n}
+Elige el Miqat de tu ruta
+A {d} km del Miqat
+Estás en el Miqat. Entra en Ihram para la Umra ahora; no lo cruces sin Ihram.
+El Miqat está cerca. Prepárate: ghusl y ponte la vestimenta de Ihram.
+Todavía estás lejos del Miqat.
+Estás cerca de La Meca. Si estás dentro del límite del Haram, entra en Ihram para la Umra desde el Hill (p. ej., Tan'im).
+El servicio de ubicación está desactivado. Actívalo e inténtalo de nuevo.
+No se concedió el permiso de ubicación.
+El permiso de ubicación fue denegado de forma permanente. Actívalo en los ajustes.
+No se pudo obtener tu ubicación. Inténtalo de nuevo.
+Si viajas en avión, atiende el aviso del piloto sobre el Miqat y entra en Ihram antes de cruzarlo.
+Sunnas antes del Ihram
+Prohibiciones del Ihram
+Talbiya y duas
+Solo orientativo; confirma con un erudito o con tu grupo. Las coordenadas de los Miqat son aproximadas.
+Conteo automático por ubicación
+La app sigue tu movimiento alrededor de la Kaaba y cuenta las vueltas automáticamente. El botón «Completar vuelta» siempre está disponible.
+Activar conteo automático
+Modo simulación (para pruebas)
+Detener
+Empezar en la Piedra Negra
+Colócate frente a la Piedra Negra (luz verde) en el Mataf y toca el botón.
+Reiniciar punto de inicio
+Progreso de la vuelta: {p}%
+Restan: unos {m} m ({d}°)
+Distancia al centro de la Kaaba: {m} m
+Sentido: antihorario (Kaaba a tu izquierda).
+Señal de ubicación débil. Conteo en pausa.
+Estás fuera del área del Mataf. Acércate a la Kaaba para empezar a contar.
+Modo simulación: movimiento de prueba alrededor de la Kaaba.
+La precisión del GPS dentro del Haram es limitada y el conteo puede fallar. Revisa el contador y corrígelo a mano si hace falta.
+Esperando la primera señal de ubicación...
+Ubicación y Miqat
+Opcional: encuentra el Miqat más cercano antes de empezar.

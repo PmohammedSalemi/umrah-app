@@ -1,0 +1,33 @@
+Duolar va qo'llanma
+Umrangiz uchun ishonchli duolar, internetsiz ham mavjud
+Hammasi
+Saqlangan
+Hali saqlangan duo yo'q. Bu yerda saqlash uchun istalgan duodagi xatcho'pni bosing.
+Nusxa olish
+Ro'yxatingizga saqlandi
+Ro'yxatingizdan olib tashlandi
+Ishonchli duolar
+Internetsiz ishlaydi
+Ismingiz
+Ismni tahrirlash
+Ismingizni kiriting
+Saqlash
+Jarayoningiz
+Tavof: {m} aylanishdan {n}-si
+Sa'y: {m} qatnovdan {n}-si
+Sozlamalar
+Til
+Matn o'lchami
+Barcha jarayonni tiklash
+Bu tavof va sa'y jarayonini tiklaydi. Davom etasizmi?
+Jarayon tiklandi
+Ilova haqida
+Umrah Companion umrada bosqichma-bosqich amallar, hisoblagichlar va ishonchli duolar bilan sizga hamroh bo'ladi, internetsiz ham.
+Versiya {v}
+Joylashuvingiz faqat qurilmangizda ishlatiladi va hech qayerga yuborilmaydi.
+Bu ilova faqat yordamchi. Doim malakali olimlar ko'rsatmasiga amal qiling.
+Alloh nomi bilan, va Alloh eng ulug'dir.
+Ey Robbimiz, bizdan qabul qil. Albatta Sen eshituvchi va biluvchisan.
+Alloh poklikdadir, hamd Allohgadir, Allohdan o'zga iloh yo'q va Alloh eng ulug'dir.
+Ey Robbimiz, biz o'zimizga zulm qildik. Agar bizni mag'firat qilmasang va rahm qilmasang, albatta ziyon ko'ruvchilardan bo'lamiz.
+Ey Robbimiz, bizni hidoyat qilganingdan keyin qalblarimizni og'dirma va bizga O'z huzuringdan rahmat ato et. Albatta Sen ko'p ato etuvchisan.

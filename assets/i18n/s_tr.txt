@@ -1,0 +1,34 @@
+Safa ile Merve arasındaki gidişlerinizi takip edin
+GİDİŞ İLERLEMESİ
+{m} gidişin {n} tanesi
+Mevcut Gidiş
+Merve'ye doğru
+Safa'ya doğru
+{a} noktasından {b} noktasına
+Safa
+Merve
+Hedef
+Bu gidişin mesafesi
+Geçen süre
+Genel toplam
+Sıradaki: {a} noktasından {b} noktasına sabit adımlarla yürüyün ve {b} noktasına varınca düğmeye dokunun.
+Sa'ye Başla
+Safa'dan başlayın
+Gidişi Tamamla
+{b} noktasına varınca dokunun
+Sa'yi Bitir
+Duraklat
+Devam
+Paylaş
+Allah sa'yinizi kabul etsin
+Yedi gidişi {t} sürede tamamladınız. Saçınızı tıraş edip veya kısaltıp umrenizi tamamlayın.
+Erkekler: iki yeşil ışık arasında hızlı yürüyün.
+BAŞLANGIÇ DUASI
+SAFA VE MERVE'DE ZİKİR
+YÜRÜRKEN
+Şüphesiz Safa ile Merve Allah'ın şiarlarındandır. Allah'ın başladığı yerden başlıyorum.
+Allah en büyüktür (3 kez). Allah'tan başka ilah yoktur, tektir, ortağı yoktur. Mülk O'nundur, hamd O'nundur ve O her şeye kadirdir. Allah'tan başka ilah yoktur, tektir; vaadini yerine getirdi, kuluna yardım etti ve düşman birliklerini tek başına bozguna uğrattı. Üç kez tekrarlayın, arada dua edin.
+Rabbim, bağışla ve merhamet et; sen merhamet edenlerin en hayırlısısın.
+Sa'yim: {m} gidişin {n} tanesi, süre {t}.
+Panoya kopyalandı
+Mesafeler yaklaşıktır (gidiş başına yaklaşık 450 m).

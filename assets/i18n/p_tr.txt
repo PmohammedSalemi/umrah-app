@@ -1,0 +1,44 @@
+Ne yapmak istersiniz?
+Devam etmek için bir hizmet seçin
+Umre İbadetleri
+İhram, tavaf, sa'y ve dualar
+Kıble Pusulası
+Kâbe'nin yönünü bulun
+Namaz Vakitleri
+Konumunuza göre doğru vakitler ve ezan
+Konumu güncelle
+Konum gerekli. Konumunuzu bulmak için düğmeye dokunun.
+Konum bulundu
+Kıble Pusulası
+Kıble yönü: Kuzey'den {d}°
+Kâbe'ye uzaklık: {d} km
+Yönünüz: {d}°
+Kıbleye bakıyorsunuz
+Kâbe simgesi en üste gelene kadar dönün
+En iyi doğruluk için telefonu düz tutun, 8 çizer gibi hareket ettirin ve metal ile mıknatıslardan uzak durun.
+Bu cihazda pusula sensörü bulunamadı. Bir telefon kullanın veya deneme çubuğunu deneyin.
+Deneme modu (sensörsüz)
+Kıble yönü konumunuzdan tam olarak hesaplanır. Pusula cihaz sensörüne bağlıdır; mümkünse ikinci bir kaynakla doğrulayın.
+Namaz Vakitleri
+Sıradaki vakit
+{t} sonra
+İmsak
+Güneş
+Öğle
+İkindi
+Akşam
+Yatsı
+Hesaplama yöntemi
+Ümmü'l-Kurâ (Mekke)
+Dünya İslam Birliği
+Mısır Genel Otoritesi
+Karaçi (İslami İlimler)
+ISNA (Kuzey Amerika)
+İkindi hesabı
+Standart
+Hanefi
+Vakit girince ezan çal (uygulama açıkken)
+Ezanı çal
+Durdur
+Ezan ses dosyası bulunamadı. Dosyayı assets/audio klasörüne ekleyin (README'ye bakın).
+Vakitler cihazınızda konum ve saat diliminizden hesaplanır; yerel camiden bir iki dakika farklı olabilir.

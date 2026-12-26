@@ -1,0 +1,44 @@
+Me kake so ka yi?
+Zaɓi sabis don ci gaba
+Ibadun Umra
+Harama, Tawafi, Sa'i da addu'o'i
+Kamfas na Alkibla
+Nemo alkiblar Ka'aba
+Lokutan Sallah
+Ingantattun lokuta da kiran sallah bisa wurinka
+Sabunta wuri
+Ana buƙatar wuri. Danna maɓallin don gano wurinka.
+An samu wuri
+Kamfas na Alkibla
+Alkibla: {d}° daga Arewa
+Nisa zuwa Ka'aba: {d} km
+Inda kake fuskanta: {d}°
+Kana fuskantar Alkibla
+Juya har alamar Ka'aba ta kai sama
+Don ingantaccen daidaito, riƙe wayarka a kwance, motsa ta kamar lamba 8, ka nisanci ƙarfe da maganaɗisu.
+Ba a samu na'urar kamfas a wannan na'urar ba. Yi amfani da waya ko gwada mai gwaji.
+Yanayin gwaji (babu na'ura)
+Ana ƙididdige alkibla daidai daga wurinka. Kamfas yana dogara da na'urar wayarka, don haka tabbatar da wani tushe idan zai yiwu.
+Lokutan Sallah
+Sallah mai zuwa
+nan da {t}
+Asuba
+Fitowar rana
+Azahar
+La'asar
+Magariba
+Isha'i
+Hanyar ƙididdiga
+Ummul Qura (Makka)
+Ƙungiyar Musulmin Duniya
+Hukumar Masar
+Karachi (Ilimin Musulunci)
+ISNA (Arewacin Amurka)
+Ƙididdigar La'asar
+Daidaitacce
+Hanafi
+Kunna kiran sallah a lokacin sallah (idan manhajar a buɗe take)
+Kunna kiran sallah
+Tsaya
+Ba a samu sautin kiran sallah ba. Ƙara fayil ɗin a assets/audio (duba README).
+Ana ƙididdige lokuta a na'urarka daga wurinka da yankin lokaci, kuma suna iya bambanta da minti ɗaya ko biyu da masallacin yankinka.

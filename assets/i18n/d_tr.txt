@@ -1,0 +1,33 @@
+Dualar ve Rehber
+Umreniz için sahih dualar, çevrimdışı kullanılabilir
+Tümü
+Kayıtlı
+Henüz kayıtlı dua yok. Buraya kaydetmek için herhangi bir duadaki yer imine dokunun.
+Kopyala
+Listenize kaydedildi
+Listenizden kaldırıldı
+Sahih dualar
+Çevrimdışı çalışır
+Adınız
+Adı düzenle
+Adınızı girin
+Kaydet
+İlerlemeniz
+Tavaf: {m} turun {n} tanesi
+Sa'y: {m} gidişin {n} tanesi
+Ayarlar
+Dil
+Yazı boyutu
+Tüm ilerlemeyi sıfırla
+Bu işlem tavaf ve sa'y ilerlemenizi sıfırlar. Devam edilsin mi?
+İlerleme sıfırlandı
+Hakkında
+Umrah Companion, umrede adım adım ibadetler, sayaçlar ve sahih dualarla size eşlik eder; internetsiz de çalışır.
+Sürüm {v}
+Konumunuz yalnızca cihazınızda kullanılır ve hiçbir yere gönderilmez.
+Bu uygulama yalnızca bir yardımcıdır. Her zaman yetkin âlimlerin rehberliğine uyun.
+Allah'ın adıyla, Allah en büyüktür.
+Rabbimiz! Bizden kabul buyur. Şüphesiz sen işitensin, bilensin.
+Allah'ı tenzih ederiz, hamd Allah'ındır, Allah'tan başka ilah yoktur ve Allah en büyüktür.
+Rabbimiz! Biz kendimize zulmettik. Eğer bizi bağışlamaz ve bize merhamet etmezsen mutlaka ziyana uğrayanlardan oluruz.
+Rabbimiz! Bizi doğru yola ilettikten sonra kalplerimizi eğriltme ve bize katından bir rahmet bağışla. Şüphesiz sen çok bağışlayansın.

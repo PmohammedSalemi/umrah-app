@@ -1,0 +1,90 @@
+Assalamu'alaikum
+Tamu Allah
+Makkah, Arab Saudi
+PERJALANAN UMRAH
+Perjalanan Sucimu
+Laksanakan manasik dengan mudah, fokus, dan khusyuk.
+Lanjutkan Umrah
+Hari {n} dari {m}
+Progres Umrah
+{n} dari {m} manasik selesai
+{p}% Selesai
+Selesai
+Manasik Berikutnya
+{n} Putaran
+{n} Perjalanan
+Makkah
+Manasik & Panduan
+Lihat Semua
+Mulai Tawaf
+Mengelilingi Ka'bah
+Mulai Sa'i
+Antara Safa & Marwah
+Mulai
+Doa
+Doa & Dzikir
+Panduan
+Langkah demi Langkah
+Doa Hari Ini
+Ya Tuhan kami, berilah kami kebaikan di dunia dan kebaikan di akhirat, dan lindungilah kami dari azab neraka.
+Hitung putaran Anda mengelilingi Ka'bah
+Makkah • Masjidil Haram
+Putaran {n} dari {m}
+dari {m}
+PUTARAN SELESAI
+Total {n} putaran
+Selesaikan Putaran
+Ketuk setelah menyelesaikan tiap putaran
+DOA PUTARAN INI
+Urungkan
+Atur Ulang
+Atur ulang penghitung dan mulai dari awal?
+Batal
+Ya, atur ulang
+Semoga Allah menerima tawaf Anda
+Anda telah menyelesaikan tujuh putaran. Sekarang lanjutkan ke Sa'i.
+Lanjut ke Sa'i
+Doa yang disarankan. Anda juga boleh berdoa dengan kata-kata sendiri.
+Ihram
+Miqat, sunnah & doa
+Lokasi & Miqat Anda
+Temukan lokasi Anda untuk melihat miqat terdekat dan diingatkan sebelum melewatinya.
+Temukan lokasiku
+Mencari lokasi...
+Akurasi: ± {m} m
+Jarak ke Ka'bah: {d} km
+Miqat terdekat: {n}
+Pilih miqat di rute Anda
+{d} km dari miqat
+Anda berada di miqat. Berihramlah untuk umrah sekarang; jangan melewatinya tanpa ihram.
+Miqat sudah dekat. Bersiaplah: mandi dan kenakan pakaian ihram.
+Anda masih jauh dari miqat.
+Anda dekat Makkah. Jika berada di dalam batas Haram, berihramlah untuk umrah dari luar Haram, misalnya Tan'im.
+Layanan lokasi mati. Aktifkan lalu coba lagi.
+Izin lokasi tidak diberikan.
+Izin lokasi ditolak permanen. Aktifkan di pengaturan perangkat.
+Lokasi tidak dapat ditemukan. Silakan coba lagi.
+Jika naik pesawat, dengarkan pengumuman pilot tentang miqat dan berihramlah sebelum melewatinya.
+Sunnah sebelum Ihram
+Larangan Ihram
+Talbiyah & Doa
+Hanya panduan; konfirmasikan kepada ustaz atau rombongan Anda. Koordinat miqat bersifat perkiraan.
+Penghitungan otomatis dengan lokasi
+Aplikasi melacak gerakan Anda mengelilingi Ka'bah dan menghitung putaran otomatis. Tombol "Selesaikan Putaran" selalu tersedia.
+Aktifkan hitung otomatis
+Mode simulasi (untuk uji coba)
+Berhenti
+Mulai dari Hajar Aswad
+Berdirilah sejajar Hajar Aswad (lampu hijau) di area tawaf, lalu ketuk tombol.
+Atur ulang titik mulai
+Progres putaran: {p}%
+Sisa: sekitar {m} m ({d}°)
+Jarak dari pusat Ka'bah: {m} m
+Arah: berlawanan jarum jam (Ka'bah di sebelah kiri Anda).
+Sinyal lokasi lemah. Penghitungan dijeda.
+Anda di luar area tawaf. Dekati Ka'bah untuk mulai menghitung.
+Mode simulasi: gerakan uji coba mengelilingi Ka'bah.
+Akurasi GPS di dalam Haram terbatas dan hitungan bisa meleset. Periksa penghitung dan perbaiki secara manual bila perlu.
+Menunggu sinyal lokasi pertama...
+Lokasi & Miqat
+Opsional: temukan miqat terdekat sebelum memulai.

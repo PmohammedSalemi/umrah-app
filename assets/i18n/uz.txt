@@ -1,0 +1,90 @@
+Assalomu alaykum
+Allohning mehmoni
+Makka, Saudiya Arabistoni
+UMRA SAFARI
+Muqaddas safaringiz
+Ibodatlaringizni osonlik, e'tibor va xushu' bilan ado eting.
+Umrani davom ettirish
+{m} kunning {n}-kuni
+Umra jarayoni
+{m} ta amaldan {n} tasi bajarildi
+{p}% bajarildi
+Bajarildi
+Keyingi amal
+{n} aylanish
+{n} qatnov
+Makka
+Amallar va yo'riqnoma
+Hammasini ko'rish
+Tavofni boshlash
+Ka'ba atrofida aylanish
+Sa'yni boshlash
+Safo va Marva orasida
+Boshlash
+Duo
+Duo va zikrlar
+Qo'llanma
+Bosqichma-bosqich
+Kunlik duo
+Ey Robbimiz! Bizga bu dunyoda ham yaxshilik, oxiratda ham yaxshilik ber va bizni do'zax azobidan saqla.
+Ka'ba atrofidagi aylanishlaringizni kuzating
+Makka • Masjidul Harom
+{m} aylanishning {n}-si
+/ {m}
+Bajarilgan aylanishlar
+Jami {n} aylanish
+Aylanishni yakunlash
+Har bir aylanishdan keyin bosing
+BU AYLANISH DUOSI
+Bekor qilish
+Qayta o'rnatish
+Hisoblagich qayta o'rnatilib, boshidan boshlansinmi?
+Bekor qilish
+Ha, qayta o'rnatish
+Alloh tavofingizni qabul qilsin
+Yetti aylanishni ham tugatdingiz. Endi sa'yga o'tishingiz mumkin.
+Sa'yga o'tish
+Tavsiya etilgan duolar. O'z so'zlaringiz bilan ham duo qilishingiz mumkin.
+Ehrom
+Miqot, sunnatlar va duolar
+Joylashuvingiz va miqot
+Eng yaqin miqotni ko'rish va undan o'tishdan oldin eslatma olish uchun joylashuvingizni aniqlang.
+Joylashuvimni aniqlash
+Joylashuv aniqlanmoqda...
+Aniqlik: ± {m} m
+Ka'bagacha masofa: {d} km
+Eng yaqin miqot: {n}
+Yo'lingizdagi miqotni tanlang
+Miqotgacha {d} km
+Siz miqotdasiz. Hoziroq umra uchun ehrom bog'lang; ehromsiz o'tmang.
+Miqot yaqin. Tayyorlaning: g'usl qiling va ehrom kiyimini kiying.
+Siz hali miqotdan uzoqdasiz.
+Siz Makka yaqinidasiz. Harom chegarasi ichida bo'lsangiz, umra ehromini Hildan (masalan, Tan'im) bog'lang.
+Joylashuv xizmati o'chiq. Yoqib, qayta urinib ko'ring.
+Joylashuv ruxsati berilmadi.
+Joylashuv ruxsati butunlay rad etilgan. Qurilma sozlamalarida yoqing.
+Joylashuv aniqlanmadi. Qayta urinib ko'ring.
+Samolyotda kelsangiz, uchuvchining miqot haqidagi e'loniga quloq soling va undan oldin ehrom bog'lang.
+Ehromdan oldingi sunnatlar
+Ehrom man etilganlari
+Talbiya va duolar
+Faqat yo'l-yo'riq uchun; olim yoki guruhingiz bilan tasdiqlang. Miqot koordinatalari taxminiy.
+Joylashuv bo'yicha avtomatik hisob
+Ilova Ka'ba atrofidagi harakatingizni kuzatib, aylanishlarni avtomatik sanaydi. "Aylanishni yakunlash" tugmasi doim mavjud.
+Avtomatik hisobni yoqish
+Simulyatsiya rejimi (sinov uchun)
+To'xtatish
+Hajarul Asvaddan boshlash
+Matofda Hajarul Asvad (yashil chiroq) qarshisida turing va tugmani bosing.
+Boshlanish nuqtasini qayta belgilash
+Aylanish jarayoni: {p}%
+Qoldi: taxminan {m} m ({d}°)
+Ka'ba markazigacha masofa: {m} m
+Yo'nalish: soat miliga teskari (Ka'ba chap tomoningizda).
+Joylashuv signali zaif. Hisob to'xtatildi.
+Siz matof hududidan tashqaridasiz. Hisobni boshlash uchun Ka'baga yaqinlashing.
+Simulyatsiya rejimi: Ka'ba atrofida sinov harakati.
+Haram ichida GPS aniqligi cheklangan va hisob ba'zan adashishi mumkin. Hisoblagichni tekshiring va kerak bo'lsa qo'lda to'g'rilang.
+Birinchi joylashuv signali kutilmoqda...
+Joylashuv va miqot
+Ixtiyoriy: boshlashdan oldin eng yaqin miqotni aniqlang.

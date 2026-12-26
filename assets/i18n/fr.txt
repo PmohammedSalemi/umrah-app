@@ -1,0 +1,90 @@
+As-salamu alaykum
+Invité d'Allah
+La Mecque, Arabie saoudite
+VOYAGE DE LA OUMRA
+Votre voyage sacré
+Accomplissez vos rites avec sérénité, concentration et dévotion.
+Poursuivre la Oumra
+Jour {n} sur {m}
+Progression de la Oumra
+{n} rites sur {m} accomplis
+{p} % terminé
+Terminé
+Prochain rite
+{n} tours
+{n} trajets
+La Mecque
+Rites et guide
+Tout voir
+Commencer le Tawaf
+Circumambulation
+Commencer le Sa'i
+Entre Safa et Marwa
+Commencer
+Invocation
+Invocations
+Guide
+Pas à pas
+Invocation du jour
+Notre Seigneur, accorde-nous une belle part ici-bas et une belle part dans l'au-delà, et protège-nous du châtiment du Feu.
+Suivez vos tours autour de la Kaaba
+La Mecque • Masjid al-Haram
+Tour {n} sur {m}
+sur {m}
+TOURS TERMINÉS
+{n} tours au total
+Terminer le tour
+Touchez après chaque tour terminé
+INVOCATION DE CE TOUR
+Annuler
+Réinitialiser
+Réinitialiser le compteur et recommencer ?
+Annuler
+Oui, réinitialiser
+Qu'Allah accepte votre Tawaf
+Vous avez terminé les sept tours. Vous pouvez passer au Sa'i.
+Passer au Sa'i
+Invocations suggérées. Vous pouvez aussi prier avec vos propres mots.
+Ihram
+Miqat, sunnas et invocations
+Votre position et le Miqat
+Localisez-vous pour voir le Miqat le plus proche et être alerté avant de le dépasser.
+Me localiser
+Localisation...
+Précision : ± {m} m
+Distance jusqu'à la Kaaba : {d} km
+Miqat le plus proche : {n}
+Choisissez le Miqat de votre route
+À {d} km du Miqat
+Vous êtes au Miqat. Entrez en Ihram pour la Oumra maintenant ; ne le dépassez pas sans Ihram.
+Le Miqat est proche. Préparez-vous : ghusl et vêtements d'Ihram.
+Vous êtes encore loin du Miqat.
+Vous êtes près de La Mecque. Si vous êtes dans les limites du Haram, entrez en Ihram depuis le Hill (ex. Tan'im).
+La localisation est désactivée. Activez-la et réessayez.
+L'autorisation de localisation n'a pas été accordée.
+L'autorisation de localisation est refusée définitivement. Activez-la dans les réglages.
+Position introuvable. Veuillez réessayer.
+En avion, écoutez l'annonce du pilote concernant le Miqat et entrez en Ihram avant de le franchir.
+Sunnas avant l'Ihram
+Interdits de l'Ihram
+Talbiya et invocations
+À titre indicatif ; confirmez auprès d'un savant ou de votre groupe. Les coordonnées des Miqat sont approximatives.
+Comptage automatique par localisation
+L'application suit vos déplacements autour de la Kaaba et compte les tours automatiquement. Le bouton « Terminer le tour » reste toujours disponible.
+Activer le comptage automatique
+Mode simulation (pour tester)
+Arrêter
+Partir de la Pierre noire
+Placez-vous en face de la Pierre noire (lumière verte) au Mataf, puis touchez le bouton.
+Réinitialiser le départ
+Progression du tour : {p} %
+Reste : environ {m} m ({d}°)
+Distance du centre de la Kaaba : {m} m
+Sens : antihoraire (Kaaba à votre gauche).
+Signal de localisation faible. Comptage en pause.
+Vous êtes hors de la zone du Mataf. Rapprochez-vous de la Kaaba pour commencer.
+Mode simulation : déplacement de test autour de la Kaaba.
+La précision du GPS dans le Haram est limitée et le compte peut parfois être faux. Vérifiez le compteur et corrigez-le manuellement si besoin.
+En attente du premier signal de localisation...
+Position et Miqat
+Facultatif : trouvez le Miqat le plus proche avant de commencer.

@@ -1,0 +1,90 @@
+Esselâmu aleyküm
+Allah'ın Misafiri
+Mekke, Suudi Arabistan
+UMRE YOLCULUĞU
+Kutsal Yolculuğunuz
+İbadetlerinizi kolaylıkla, odaklanarak ve huşu ile yerine getirin.
+Umreye Devam Et
+{m} günün {n}. günü
+Umre İlerlemesi
+{m} ibadetten {n} tanesi tamamlandı
+%{p} Tamamlandı
+Tamamlandı
+Sıradaki İbadet
+{n} Tur
+{n} Gidiş
+Mekke
+İbadetler ve Rehber
+Tümünü Gör
+Tavafa Başla
+Kâbe'nin Etrafında Dönüş
+Sa'ye Başla
+Safa ile Merve Arasında
+Başla
+Dua
+Dualar
+Rehber
+Adım Adım
+Günün Duası
+Rabbimiz! Bize dünyada da iyilik ver, ahirette de iyilik ver ve bizi cehennem azabından koru.
+Kâbe etrafındaki turlarınızı takip edin
+Mekke • Mescid-i Haram
+{m} turun {n}. turu
+/ {m}
+TAMAMLANAN TUR
+Toplam {n} tur
+Turu Tamamla
+Her turu bitirince dokunun
+BU TURUN DUASI
+Geri Al
+Sıfırla
+Sayaç sıfırlanıp baştan başlansın mı?
+İptal
+Evet, sıfırla
+Allah tavafınızı kabul etsin
+Yedi turu tamamladınız. Şimdi Sa'ye geçebilirsiniz.
+Sa'ye Geç
+Önerilen dualardır. Kendi sözlerinizle de dua edebilirsiniz.
+İhram
+Mikat, sünnetler ve dualar
+Konumunuz ve Mikat
+En yakın mikatı görmek ve geçmeden önce uyarılmak için konumunuzu bulun.
+Konumumu bul
+Konum aranıyor...
+Doğruluk: ± {m} m
+Kâbe'ye uzaklık: {d} km
+En yakın mikat: {n}
+Güzergâhınızdaki mikatı seçin
+Mikata {d} km
+Mikattasınız. Şimdi umre için ihrama girin; ihramsız geçmeyin.
+Mikat yakın. Hazırlanın: gusül abdesti alın ve ihram giysilerinizi giyin.
+Mikattan hâlâ uzaksınız.
+Mekke'ye yakınsınız. Harem sınırları içindeyseniz umre ihramını Hill'den (ör. Ten'im) yapın.
+Konum servisleri kapalı. Açıp tekrar deneyin.
+Konum izni verilmedi.
+Konum izni kalıcı olarak reddedildi. Cihaz ayarlarından açın.
+Konum alınamadı. Lütfen tekrar deneyin.
+Uçakla geliyorsanız pilotun mikat anonsunu dinleyin ve ondan önce ihrama girin.
+İhramdan Önce Sünnetler
+İhram Yasakları
+Telbiye ve Dualar
+Yalnızca rehberlik içindir; bir âlim veya grubunuzla teyit edin. Mikat koordinatları yaklaşıktır.
+Konumla otomatik sayım
+Uygulama Kâbe etrafındaki hareketinizi izler ve turları otomatik sayar. "Turu Tamamla" düğmesi her zaman kullanılabilir.
+Otomatik sayımı aç
+Simülasyon modu (deneme için)
+Durdur
+Hacerülesved'den başla
+Mataf'ta Hacerülesved hizasında (yeşil ışık) durun, ardından düğmeye dokunun.
+Başlangıç noktasını sıfırla
+Tur ilerlemesi: %{p}
+Kalan: yaklaşık {m} m ({d}°)
+Kâbe merkezine uzaklık: {m} m
+Yön: saat yönünün tersi (Kâbe solunuzda).
+Konum sinyali zayıf. Sayım duraklatıldı.
+Mataf alanının dışındasınız. Saymaya başlamak için Kâbe'ye yaklaşın.
+Simülasyon modu: Kâbe etrafında deneme hareketi.
+Harem içinde GPS doğruluğu sınırlıdır ve sayım bazen şaşabilir. Sayacı kontrol edin, gerekirse elle düzeltin.
+İlk konum sinyali bekleniyor...
+Konum ve Mikat
+İsteğe bağlı: başlamadan önce en yakın mikatı bulun.

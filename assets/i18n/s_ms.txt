@@ -1,0 +1,34 @@
+Jejaki pusingan anda antara Safa dan Marwah
+KEMAJUAN PERJALANAN
+{n} daripada {m} perjalanan
+Perjalanan Semasa
+Menuju Marwah
+Menuju Safa
+Dari {a} ke {b}
+Safa
+Marwah
+Destinasi
+Jarak perjalanan ini
+Masa berlalu
+Jumlah keseluruhan
+Seterusnya: berjalan dari {a} ke {b} dengan langkah tetap dan ketik butang apabila tiba di {b}.
+Mulakan Sa'i
+Mula di Safa
+Selesaikan Perjalanan
+Ketik apabila tiba di {b}
+Tamatkan Sa'i
+Jeda
+Sambung
+Kongsi
+Semoga Allah menerima sa'i anda
+Anda telah menyelesaikan tujuh perjalanan dalam {t}. Sempurnakan umrah dengan bercukur atau menggunting rambut.
+Lelaki: berjalan pantas antara dua lampu hijau.
+DOA PERMULAAN
+ZIKIR DI SAFA & MARWAH
+SEMASA BERJALAN
+Sesungguhnya Safa dan Marwah ialah antara syiar Allah. Aku bermula dengan apa yang Allah mulakan.
+Allah Maha Besar (3 kali). Tiada tuhan melainkan Allah yang Esa, tiada sekutu bagi-Nya. Milik-Nya kerajaan dan pujian, dan Dia Maha Berkuasa atas segala sesuatu. Tiada tuhan melainkan Allah yang Esa; Dia menunaikan janji-Nya, menolong hamba-Nya dan mengalahkan tentera bersekutu bersendirian. Ulangi tiga kali, dan berdoalah di antaranya.
+Wahai Tuhanku, ampunilah dan rahmatilah, sesungguhnya Engkau sebaik-baik pemberi rahmat.
+Sa'i saya: {n} daripada {m} perjalanan, masa {t}.
+Disalin ke papan keratan
+Jarak adalah anggaran (kira-kira 450 m setiap perjalanan).

@@ -1,0 +1,44 @@
+What would you like to do?
+Choose a service to continue
+Umrah Rituals
+Ihram, Tawaf, Sa'i and duas
+Qibla Compass
+Find the direction of the Kaaba
+Prayer Times
+Accurate times and adhan for your location
+Update location
+Location is needed. Tap the button to find your location.
+Location found
+Qibla Compass
+Qibla direction: {d}° from North
+Distance to the Kaaba: {d} km
+Your heading: {d}°
+You are facing the Qibla
+Turn until the Kaaba icon reaches the top
+For best accuracy, hold your phone flat, move it in a figure-8, and stay away from metal and magnets.
+No compass sensor was found on this device. Use a phone, or try the test slider.
+Test mode (no sensor)
+The Qibla direction is calculated exactly from your location. The compass depends on your device sensor, so confirm with a second source when possible.
+Prayer Times
+Next prayer
+in {t}
+Fajr
+Sunrise
+Dhuhr
+Asr
+Maghrib
+Isha
+Calculation method
+Umm al-Qura (Makkah)
+Muslim World League
+Egyptian General Authority
+Karachi (Islamic Sciences)
+ISNA (North America)
+Asr calculation
+Standard
+Hanafi
+Play the adhan at prayer time (while the app is open)
+Play adhan
+Stop
+Adhan audio was not found. Add the file to assets/audio (see README).
+Times are calculated on your device from your location and time zone, and may differ by a minute or two from your local mosque.

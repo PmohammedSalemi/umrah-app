@@ -1,0 +1,34 @@
+Sigue tus recorridos entre Safa y Marwa
+PROGRESO DE RECORRIDOS
+{n} de {m} recorridos
+Recorrido actual
+Hacia Marwa
+Hacia Safa
+De {a} a {b}
+Safa
+Marwa
+Destino
+Distancia de este recorrido
+Tiempo transcurrido
+Total general
+Siguiente: camina de {a} a {b} a paso constante y toca el botón al llegar a {b}.
+Iniciar el Sa'i
+Comienza en Safa
+Completar recorrido
+Toca al llegar a {b}
+Terminar el Sa'i
+Pausar
+Reanudar
+Compartir
+Que Allah acepte tu Sa'i
+Completaste los siete recorridos en {t}. Termina tu Umra afeitándote o acortándote el cabello.
+Hombres: caminen con paso ligero entre las dos luces verdes.
+DUA AL INICIO
+DHIKR EN SAFA Y MARWA
+MIENTRAS CAMINAS
+Ciertamente, Safa y Marwa son parte de los ritos de Allah. Comienzo por lo que Allah comenzó.
+Allah es el más grande (3 veces). No hay más dios que Allah, único, sin asociado. Suyos son el reino y la alabanza, y Él tiene poder sobre todas las cosas. No hay más dios que Allah, único; cumplió Su promesa, auxilió a Su siervo y derrotó Él solo a los coaligados. Repite tres veces, haciendo una súplica entre cada una.
+Señor mío, perdona y ten misericordia, pues Tú eres el mejor de los misericordiosos.
+Mi Sa'i: {n} de {m} recorridos, tiempo {t}.
+Copiado al portapapeles
+Las distancias son aproximadas (unos 450 m por recorrido).

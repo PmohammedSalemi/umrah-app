@@ -1,0 +1,34 @@
+Suivez vos trajets entre Safa et Marwa
+PROGRESSION DES TRAJETS
+{n} trajets sur {m}
+Trajet en cours
+Vers Marwa
+Vers Safa
+De {a} à {b}
+Safa
+Marwa
+Destination
+Distance de ce trajet
+Temps écoulé
+Total général
+Ensuite : marchez de {a} à {b} d'un pas régulier et touchez le bouton en arrivant à {b}.
+Commencer le Sa'i
+Commencez à Safa
+Terminer le trajet
+Touchez en arrivant à {b}
+Terminer le Sa'i
+Pause
+Reprendre
+Partager
+Qu'Allah accepte votre Sa'i
+Vous avez terminé les sept trajets en {t}. Achevez votre Oumra en vous rasant ou en raccourcissant les cheveux.
+Hommes : marchez d'un pas rapide entre les deux feux verts.
+INVOCATION DU DÉPART
+DHIKR SUR SAFA ET MARWA
+EN MARCHANT
+Certes, Safa et Marwa font partie des rites d'Allah. Je commence par ce par quoi Allah a commencé.
+Allah est le plus grand (3 fois). Il n'y a de divinité qu'Allah seul, sans associé. À Lui la royauté et la louange, et Il est capable de toute chose. Il n'y a de divinité qu'Allah seul ; Il a tenu Sa promesse, secouru Son serviteur et mis en déroute seul les coalisés. Répétez trois fois en faisant une invocation entre chaque.
+Mon Seigneur, pardonne et fais miséricorde, car Tu es le meilleur des miséricordieux.
+Mon Sa'i : {n} trajets sur {m}, durée {t}.
+Copié dans le presse-papiers
+Les distances sont approximatives (environ 450 m par trajet).

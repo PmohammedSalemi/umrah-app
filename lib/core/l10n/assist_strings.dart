@@ -1,0 +1,31 @@
+/// نصوص تنبيهات الموقع (العربية والإنجليزية؛ باقي اللغات تعرض الإنجليزية)
+const Map<String, Map<String, String>> assistStrings = {
+  'ar': {
+    'geoMiqatAlert': 'اقتربت من الميقات، استعد للإحرام والتلبية',
+    'geoHaramAlert': 'وصلت إلى الحرم، تقبل الله',
+    'geoOk': 'حسنًا',
+    'geoTitle': 'تنبيهات الميقات والحرم',
+    'geoMethod': 'قراءات موقع متباعدة (من 10 دقائق بعيدًا إلى 20 ثانية قرب الهدف) لتوفير البطارية. تعمل والتطبيق مفتوح.',
+    'geoHint': 'فعّل الموقع لتعرف أقرب ميقات وتصلك تنبيهات الميقات والحرم.',
+    'geoEnable': 'فعّل التنبيهات',
+    'geoKm': 'المسافة: {d} كم',
+    'geoOff': 'التنبيهات متوقفة من الإعدادات.',
+    'geoSaved': 'حسب آخر موقع محفوظ.',
+    'geoSim': 'وضع الاختبار: موقع محاكى.',
+    'geoNewTrip': 'رحلة جديدة (إعادة التنبيهات)',
+  },
+  'en': {
+    'geoMiqatAlert': 'You are approaching the Miqat. Prepare for Ihram and the Talbiyah.',
+    'geoHaramAlert': 'You have reached the Haram. May Allah accept from you.',
+    'geoOk': 'OK',
+    'geoTitle': 'Miqat & Haram alerts',
+    'geoMethod': 'Spaced location checks (10 min when far, 20 s near a target) to save battery. Works while the app is open.',
+    'geoHint': 'Enable location to see the nearest Miqat and get Miqat and Haram alerts.',
+    'geoEnable': 'Enable alerts',
+    'geoKm': 'Distance: {d} km',
+    'geoOff': 'Alerts are turned off in settings.',
+    'geoSaved': 'Based on your last saved location.',
+    'geoSim': 'Test mode: simulated location.',
+    'geoNewTrip': 'New trip (reset alerts)',
+  },
+};

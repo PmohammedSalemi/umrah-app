@@ -1,0 +1,44 @@
+Unataka kufanya nini?
+Chagua huduma ili kuendelea
+Ibada za Umra
+Ihram, Tawafu, Sa'i na dua
+Dira ya Qibla
+Pata mwelekeo wa Al-Kaaba
+Nyakati za Swala
+Nyakati sahihi na adhana kulingana na mahali ulipo
+Sasisha mahali
+Mahali panahitajika. Gusa kitufe kupata mahali ulipo.
+Mahali pamepatikana
+Dira ya Qibla
+Mwelekeo wa Qibla: {d}° kutoka Kaskazini
+Umbali hadi Al-Kaaba: {d} km
+Mwelekeo wako: {d}°
+Unaelekea Qibla
+Zungusha hadi ikoni ya Al-Kaaba ifike juu
+Kwa usahihi bora, shika simu sawa, ikunje kama namba 8, na kaa mbali na chuma na sumaku.
+Kihisi cha dira hakijapatikana kwenye kifaa hiki. Tumia simu au jaribu kitelezi cha majaribio.
+Hali ya majaribio (bila kihisi)
+Mwelekeo wa Qibla unahesabiwa kwa usahihi kutoka mahali ulipo. Dira inategemea kihisi cha kifaa, hivyo thibitisha kwa chanzo kingine inapowezekana.
+Nyakati za Swala
+Swala inayofuata
+baada ya {t}
+Alfajiri
+Macheo
+Adhuhuri
+Alasiri
+Magharibi
+Isha
+Njia ya kuhesabu
+Umm al-Qura (Makka)
+Ligi ya Dunia ya Kiislamu
+Mamlaka Kuu ya Misri
+Karachi (Sayansi ya Kiislamu)
+ISNA (Amerika Kaskazini)
+Hesabu ya Alasiri
+Kawaida
+Hanafi
+Cheza adhana wakati wa swala (programu ikiwa wazi)
+Cheza adhana
+Simamisha
+Faili ya sauti ya adhana haikupatikana. Iongeze kwenye assets/audio (tazama README).
+Nyakati huhesabiwa kwenye kifaa chako kutoka mahali na eneo la saa, na zinaweza kutofautiana dakika moja au mbili na msikiti wa eneo lako.
